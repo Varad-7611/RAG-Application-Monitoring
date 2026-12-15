@@ -1,0 +1,14 @@
+streamlit
+python-dotenv
+PyPDF2
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+langsmith
+chromadb
+sentence-transformers
+transformers
+huggingface-hub
+unstructured
+streamlit-chat
